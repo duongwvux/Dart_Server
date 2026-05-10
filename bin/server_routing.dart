@@ -8,7 +8,7 @@ Future<void> main() async {
   await loadGraph();
 
   final server = await HttpServer.bind('0.0.0.0', 8000);
-  print("Routing server running at http://192.168.1.6:8000");
+  print("Routing server running at http://192.168.100.92:8000");
 
   await for (HttpRequest req in server) {
     if (req.method == 'POST' && req.uri.path == '/route') {
